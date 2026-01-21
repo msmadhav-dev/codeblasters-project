@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | EventEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>EventEase</h1>
+    <button class="btn btn-outline" onclick="logout()">Logout</button>
+  </nav>
+
+  <section class="dashboard">
+    <h2 id="welcome"></h2>
+
+    <h3>Available Events</h3>
+    <div class="event-grid" id="eventList"></div>
+
+    <h3>My Registered Events</h3>
+    <ul id="myEvents"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
